@@ -6,16 +6,26 @@ Eine unabhängige Anwendung von **Andreas Münch**, hauptsächlich für Bosch Sm
 
 ## Herunterladen und installieren
 
-**[Windows-Setup herunterladen – Version 0.25.1](https://github.com/Bastl23/AM-HomeHub/releases/download/v0.25.1/HomeControl-0.25.1-Setup.exe)**
+**[Windows-Setup herunterladen – Version 0.29.1](https://github.com/Bastl23/AM-HomeHub/releases/download/v0.29.1/HomeControl-0.29.1-Setup.exe)**
 
 [Alle Downloads, portable ZIP-Datei und PDF-Anleitung](https://github.com/Bastl23/AM-HomeHub/releases/latest)
 
-1. Unter **Assets** die Datei `HomeControl-0.25.1-Setup.exe` herunterladen.
+1. Unter **Assets** die Datei `HomeControl-0.29.1-Setup.exe` herunterladen.
 2. Setup starten und den Installationsassistenten durchlaufen.
 3. **AM HomeHub** über das Windows-Startmenü öffnen.
 4. Im Menü **Controller einrichten** den eigenen Bosch-Controller verbinden.
 
 **Kein GitHub-Konto, keine Freigabe und ab Version 0.25.1 kein GitHub-Token für Updates erforderlich.** Die Dateinamen beginnen aus Kompatibilitätsgründen weiterhin mit HomeControl. Das Programm heißt AM HomeHub.
+
+## Neu in Version 0.29.1
+
+- Sehr kompakte Desktopfenster mit Ein/Aus-Schieber direkt neben dem Gerätenamen.
+- Pro Fenster wählbare Maus- oder Touchscreen-Bedienung; Einstellung wird gespeichert.
+- Gespeicherter Zielmonitor und optionaler Windows-Autostart für die Desktopfenster.
+- Klare Geräte-, Kontakt-, Rollladen- und Heizungszustände; veraltete Daten bleiben ausdrücklich gekennzeichnet.
+- Energieanzeige, Verbrauchskosten und aktualisierte integrierte Anleitung.
+
+Vor einem Update AM HomeHub über **Menü → AM HomeHub beenden** vollständig schließen, damit auch die Desktopfenster beendet werden.
 
 ## Voraussetzungen
 
