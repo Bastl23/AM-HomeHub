@@ -6,25 +6,24 @@ Eine unabhängige Anwendung von **Andreas Münch**, hauptsächlich für Bosch Sm
 
 ## Herunterladen und installieren
 
-**[Windows-Setup herunterladen – Version 0.29.2](https://github.com/Bastl23/AM-HomeHub/releases/download/v0.29.2/HomeControl-0.29.2-Setup.exe)**
+**[Windows-Setup herunterladen – Version 0.30.0](https://github.com/Bastl23/AM-HomeHub/releases/download/v0.30.0/HomeControl-0.30.0-Setup.exe)**
 
 [Alle Downloads, portable ZIP-Datei und PDF-Anleitungen](https://github.com/Bastl23/AM-HomeHub/releases/latest)
 
-1. Unter **Assets** die Datei `HomeControl-0.29.2-Setup.exe` herunterladen.
+1. Unter **Assets** die Datei `HomeControl-0.30.0-Setup.exe` herunterladen.
 2. Setup starten und den Installationsassistenten durchlaufen.
 3. **AM HomeHub** über das Windows-Startmenü öffnen.
 4. Im Menü **Controller einrichten** den eigenen Bosch-Controller verbinden.
 
 **Kein GitHub-Konto, keine Freigabe und ab Version 0.25.1 kein GitHub-Token für Updates erforderlich.** Die Dateinamen beginnen aus Kompatibilitätsgründen weiterhin mit HomeControl. Das Programm heißt AM HomeHub.
 
-## Neu in Version 0.29.2
+## Neu in Version 0.30.0
 
-- Separate, offline verfügbare Installationsanleitung unter **Menü → Installationsanleitung** (7 Seiten).
-- Download, Windows-Setup, Erstkopplung mit Tastendruck am Controller II, Touchfenster, Autostart, Updates und Sicherung Schritt für Schritt erklärt.
-- Überarbeitete Bedienungsanleitung (17 Seiten); beide PDFs mit Kapitelnavigation und als einzelne Downloads beim Release.
-- Alle bisherigen kompakten Desktopfenster, Touchoptionen sowie Geräte-, Hue-, Energie- und Automationsfunktionen bleiben enthalten.
+- Unter **Menü → Updates** siehst du, wie viel Platz Update-Dateien belegen. Du kannst sie nach Bestätigung manuell oder beim Programmstart automatisch bereinigen.
+- Die letzten zwei bestätigten Vorgängerversionen bleiben geschützt. Ältere Update-Ordner ohne Manifest werden übersprungen.
+- [Bedienungsanleitung, Seite 18](https://github.com/Bastl23/AM-HomeHub/releases/download/v0.30.0/AM-HomeHub-0.30.0-Anleitung.pdf#page=18) und [Installationsanleitung](https://github.com/Bastl23/AM-HomeHub/releases/download/v0.30.0/AM-HomeHub-0.30.0-Installationsanleitung.pdf) sind auch offline im Menü verfügbar.
 
-Vor einem Update AM HomeHub über **Menü → AM HomeHub beenden** vollständig schließen, damit auch die Desktopfenster beendet werden.
+Vor einem manuellen Setup-Update AM HomeHub über **Menü → AM HomeHub beenden** vollständig schließen, damit auch die Desktopfenster beendet werden.
 
 ## Voraussetzungen
 
